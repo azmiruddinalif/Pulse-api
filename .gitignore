@@ -20,9 +20,12 @@ yarn-error.log*
 electron_test.log
 
 # Environment & local secret overrides
+.env
+.env.local
 .env.*.local
 
 # Editor & OS files
+.vscode/*
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -32,7 +35,3 @@ electron_test.log
 *.sw?
 .DS_Store
 Thumbs.db
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
